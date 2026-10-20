@@ -9,7 +9,6 @@ In this tutorial you turn on Frame Profiler Plus, capture some frames, and read 
 3. Tick **Per-tick grouping (restart required)**.
 4. Close the window and restart the game.
 
-The settings window looks like this when every feature is on.
 
 ![The Frame Profiler Plus settings window](images/settings.png)
 
