@@ -21,6 +21,8 @@ The vanilla Alloc, VRAM and RAM tabs are unchanged. The number of vanilla tabs d
 | `X:` | One method timed by Extended method coverage. | Extended method coverage |
 | `Auto:` | A method that vanilla times. Not added by this mod. | none |
 
+Hover a row in any tab to show a tooltip that explains its prefix. The tooltip was added in version 1.1.0.
+
 A `H:`, `P:`, `T:` or `X:` label shows the owner mod. An `H:` label reads `H:<mod> <type>.<method> [kind]`. A `T:` label reads `T:<mod> <transpiler>: <type>.<call>`.
 
 ## CPU tab: Detail column
