@@ -9,10 +9,11 @@
 | Inlined methods | The JIT can inline small methods. A timed method can read "never seen: inlined, or not called". |
 | Patched methods | A method that another mod patches gets a `P:` scope, not an `X:` scope. |
 | Vanilla-timed methods | Methods that vanilla already times are skipped. |
+| Vanilla-timed generic methods | Frame Profiler Plus cannot find methods of generic types that vanilla times. Coverage does not skip them. |
 | Frame history | The Groups tab keeps about 1,200 frames. An older frame gives "That frame has left the profiler history". |
 | Group rows | A Groups root shows at most 500 groups. |
 | Group keys | One key table holds at most 4096 groups. More fold into `<other>`. |
-| Labels | The profiler allows 65,535 labels for all mods together. The Label ceiling setting stops new labels earlier. |
+| Labels | The profiler never frees a label. The Label ceiling setting stops new labels at the set count. |
 | Overlap | Groups of different probes overlap. Do not add the roots together. |
 | Per tick | Per-tick figures divide by the game ticks of the selected frames. Some tick work runs every few ticks, so the worst frame can be far above the mean. |
 | Human calls | The calls per tick of `Human` can be higher than the colonist count. The cause is not confirmed. It is probably pawns that are not on the map. |

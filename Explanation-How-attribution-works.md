@@ -24,7 +24,7 @@ A call counts as added if it is a new instruction, or if an existing instruction
 
 ## Labels
 
-Every scope needs a profiler label. The profiler allows 65,535 labels for all mods together, and it never frees one. So labels are created the first time a scope runs, not when a patch is installed. A patch that never runs costs no label. The **Label ceiling** setting stops new labels before the limit.
+Every scope needs a profiler label. The profiler never frees a label. Each label uses memory until the game restarts. So labels are created the first time a scope runs, not when a patch is installed. A patch that never runs costs no label. The **Label ceiling** setting stops new labels at the set count.
 
 ## Why it is off by default
 

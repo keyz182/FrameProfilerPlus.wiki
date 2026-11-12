@@ -38,5 +38,5 @@ All screenshots on this wiki come from a small test colony with a test mod. Your
 
 ## Requirements
 
-- RimWorld 1.7.
+- RimWorld 1.7, build 5005 or later.
 - The Harmony mod (`brrainz.harmony`). Load Frame Profiler Plus directly after it.
